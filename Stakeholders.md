@@ -1,7 +1,7 @@
 
 # User Stories
 
-## Student Activity Management System
+## AI based college notice and Dealines
 
 | ID | User Story | Priority |
 |---|---|---|
